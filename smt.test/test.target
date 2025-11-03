@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?pde version="3.8"?>
+<target name="test">
+	<locations>
+		<location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+			<repository location="https://download.eclipse.org/eclipse/updates/4.37/"/>
+			<unit id="org.eclipse.platform.ide" version="4.37.0.I20250905-0730"/>
+		</location>
+		<location includeDependencyDepth="direct" includeDependencyScopes="compile" includeSource="true" missingManifest="generate" type="Maven">
+			<dependencies>
+				<dependency>
+					<groupId>org.sosy-lab</groupId>
+					<artifactId>common</artifactId>
+					<version>0.3000-609-g90a352c</version>
+					<type>jar</type>
+				</dependency>
+				<dependency>
+					<groupId>org.sosy-lab</groupId>
+					<artifactId>java-smt</artifactId>
+					<version>5.0.1-523-g9001c0ea4</version>
+					<type>jar</type>
+				</dependency>
+				<dependency>
+					<groupId>org.sosy-lab</groupId>
+					<artifactId>javasmt-solver-z3</artifactId>
+					<version>4.14.0</version>
+					<type>pom</type>
+				</dependency>
+			</dependencies>
+		</location>
+	</locations>
+</target>

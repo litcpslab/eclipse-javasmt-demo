@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Solver
+Bundle-SymbolicName: solver;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Require-Bundle: org.eclipse.ui,
+ z3.bundle;bundle-version="1.0.0",
+ wrapped.org.sosy-lab.java-smt;bundle-version="5.0.1",
+ wrapped.org.sosy-lab.common;bundle-version="0.3000.0",
+ com.google.guava;bundle-version="31.0.1"
+Automatic-Module-Name: sovler
+Bundle-RequiredExecutionEnvironment: JavaSE-21

@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Bundle
+Bundle-SymbolicName: z3.bundle
+Bundle-Version: 1.0.0.qualifier
+Export-Package: com.microsoft.z3,
+ com.microsoft.z3.enumerations
+Automatic-Module-Name: z3.bundle
+Bundle-ClassPath: lib/com.microsoft.z3-4.14.0.jar
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Bundle-NativeCode: lib/libz3.so;osname=Linux;processor=x86-64,lib/libz3java.so;osname=Linux
